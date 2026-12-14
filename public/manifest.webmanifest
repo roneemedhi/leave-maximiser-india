@@ -1,0 +1,8 @@
+{
+  "name": "Leave Maximiser India \u2014 Long-Weekend Planner",
+  "short_name": "leave-maximiser",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1020",
+  "theme_color": "#ff7a59"
+}

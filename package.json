@@ -1,0 +1,12 @@
+{
+  "name": "leave-maximiser",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free India long-weekend planner: turn a few leave days into the longest breaks, with editable holidays.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "start": "npx --yes serve ."
+  }
+}

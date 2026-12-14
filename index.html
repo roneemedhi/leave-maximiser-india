@@ -1,0 +1,30 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leave Maximiser India — Free Long-Weekend Planner</title>
+<meta name="description" content="Turn a few leave days into the longest breaks in India. Free planner with editable holidays — add your company and festival holidays and get the smartest dates to book.">
+<link rel="manifest" href="public/manifest.webmanifest"><link rel="stylesheet" href="src/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Leave Maximiser India","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+</head><body><div class="wrap">
+<header><span class="badge">100% free · No sign-up · India</span>
+<h1>🌴 Leave Maximiser</h1><p class="sub">Five leave days can become twelve-plus days off — if you pick the right dates. Add your holidays, set your leave budget, and get the smartest breaks of the year.</p></header>
+
+<section class="card"><h2>1 · Your year & leave</h2><div class="grid">
+<label>Year <select id="year"><option>2027</option><option>2026</option><option>2028</option></select></label>
+<label>Leave days to spend <input id="budget" type="number" min="1" max="30" value="5"></label></div>
+<p class="sub" style="margin:10px 0 0">Preset = fixed-date national holidays only. Festival, state and company holidays vary — add yours below so the plan is exact for you. Always confirm with your employer's holiday list.</p></section>
+
+<section class="card"><h2>2 · Your holidays</h2><div id="holidays" class="row"></div>
+<div class="grid" style="margin-top:12px"><input id="hdate" type="date"><input id="hname" placeholder="Holiday name (e.g. Diwali, company holiday)"></div>
+<div class="row" style="margin-top:10px"><button class="ghost" id="addh">+ Add holiday</button></div></section>
+
+<section class="card"><div class="row"><button id="plan">✨ Maximise my leave</button>
+<a class="btn" id="wa" target="_blank" rel="noopener">Share plan on WhatsApp</a>
+<button class="ghost" id="copy">Copy plan</button><button class="ghost" onclick="window.print()">🖨 Print</button></div>
+<div id="out" style="margin-top:16px"></div></section>
+
+<details class="card"><summary><strong>Admin</strong> (owner only)</summary>
+<p class="sub" style="margin:8px 0">Full access, no payments. Verified server-side; password never stored in this page.</p>
+<div class="grid"><input id="aemail" type="email" placeholder="Admin email" autocomplete="username">
+<input id="apass" type="password" placeholder="Admin password" autocomplete="current-password"></div>
+<div class="row" style="margin-top:10px"><button class="ghost" id="alogin">Admin sign in</button></div><p id="aresult"></p></details>
+<footer>Leave Maximiser · Free forever · Your holidays stay in your browser · <a href="#" onclick="alert('Privacy: no data is collected or uploaded. Holiday dates vary by state/employer — confirm before booking travel.');return false">Privacy & accuracy note</a></footer>
+</div><script type="module" src="src/app.js"></script><script src="https://auth.productbyronee.me/admin-check.js" defer></script></body></html>

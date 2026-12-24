@@ -1,7 +1,7 @@
 # Leave Maximiser India — Long-Weekend Planner
 
-**Live Production App:** https://leave.productbyronee.me
-**Full Executive Portfolio:** https://productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://leave.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 Free India long-weekend planner: turn a few leave days into the longest breaks, with editable holidays.
 

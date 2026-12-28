@@ -1,24 +1,46 @@
-# Leave Maximiser India — Long-Weekend Planner
+# Leave Maximiser India
+
+Free long-weekend and leave optimiser for India. Turn a few leave days into the longest breaks, with editable holidays.
 
 🚀 **Live Interactive Demo:** [Launch App](https://leave.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-Free India long-weekend planner: turn a few leave days into the longest breaks, with editable holidays.
+![Leave Maximiser India long-weekend planner showing leave days and holiday breaks](docs/preview-desktop.jpg)
 
-**100% free. No payments, no sign-up.** Built locally for owner approval — not deployed.
+## Overview
 
-## Run locally
+Free long-weekend and leave optimiser for India. Turn a few leave days into the longest breaks, with editable holidays.
+
+## Who it is for
+
+Employees in India planning annual leave around public holidays and long weekends.
+
+## Key Capabilities
+
+- Find the longest breaks from a small number of leave days
+- Editable holiday list, so regional holidays can be adjusted
+- 100% free, no payments and no sign-up
+- Everything runs in the browser. No personal data is collected, uploaded or sold
+
+## Tech Stack
+
+HTML with JavaScript and CSS. Core logic in `src/logic.js`, UI in `src/app.js`, tests in `tests/`.
+
+## Quickstart
+
 ```bash
+git clone https://github.com/roneemedhi/leave-maximiser-india.git
+cd leave-maximiser-india
 npm test
 npx --yes serve .
 ```
-Open the printed URL. Core logic lives in `src/logic.js` (tested), UI in `src/app.js`.
 
-## Admin account
-Owner admin (full access, no payments/restrictions) is verified **server-side** by `functions/api/admin.js` against `ADMIN_EMAIL` / `ADMIN_SALT` / `ADMIN_PASSWORD_HASH` environment variables (see `.env.example`). No password is stored in code, files or this repo. Set the hash in Cloudflare Pages settings at deploy time; until then the admin panel reports "setup required".
+Open the printed URL.
 
-## Privacy
-Everything runs in the browser. No personal data is collected, uploaded or sold.
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first and keep changes focused. Never commit secrets or personal information.
 
 ## Licence
-MIT — see `LICENSE`.
+
+See [LICENSE](LICENSE).

@@ -7,6 +7,8 @@ Free long-weekend and leave optimiser for India. Turn a few leave days into the 
 
 ![Leave Maximiser India long-weekend planner showing leave days and holiday breaks](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 Free long-weekend and leave optimiser for India. Turn a few leave days into the longest breaks, with editable holidays.

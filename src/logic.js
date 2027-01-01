@@ -1,10 +1,13 @@
 
+// Numeric guard: every number is capped at 1,000,000 before tighter limits.
+export function clampNumber(value,min=0,max=1000000){const n=Number(value);if(!Number.isFinite(n))return min;return Math.min(1000000,Math.max(min,Math.min(max,n)))}
+
 export const FIXED_HOLIDAYS=y=>[
  [`${y}-01-01`,"New Year's Day"],[`${y}-01-26`,"Republic Day"],[`${y}-04-14`,"Ambedkar Jayanti"],
  [`${y}-08-15`,"Independence Day"],[`${y}-10-02`,"Gandhi Jayanti"],[`${y}-12-25`,"Christmas Day"]];
 export const iso=d=>d.toISOString().slice(0,10);
 export function isOff(date,holidays){const d=new Date(date+"T00:00:00Z");return [0,6].includes(d.getUTCDay())||holidays.has(date)}
-export function planBreaks(year,holidayList,budget){
+export function planBreaks(year,holidayList,budget){ year=clampNumber(year,1900,2200); budget=clampNumber(budget,1,30);
   const holidays=new Set(holidayList), days=[];
   for(let d=new Date(Date.UTC(year,0,1));d.getUTCFullYear()===year;d.setUTCDate(d.getUTCDate()+1)) days.push(iso(new Date(d)));
   const off=days.map(d=>isOff(d,holidays)), candidates=[];

@@ -5,9 +5,9 @@
 <meta property="og:description" content="Turn a few leave days into the longest breaks in India. Free planner with editable holidays.">
 <meta property="og:type" content="website"><meta name="theme-color" content="#0b3b39">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3b39'/%3E%3Ccircle cx='44' cy='20' r='9' fill='%23ffb347'/%3E%3Cpath d='M12 50c8-14 16-20 26-22-4 10-12 18-26 22z' fill='%232ec4a6'/%3E%3C/svg%3E">
-<link rel="manifest" href="public/manifest.webmanifest"><link rel="stylesheet" href="src/styles.css">
+<script src="theme.js"></script><link rel="manifest" href="public/manifest.webmanifest"><link rel="stylesheet" href="src/styles.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Leave Maximiser India","applicationCategory":"UtilitiesApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
-<style>/*responsive-basics*/html,body{overflow-x:clip}img,video,canvas,svg{max-width:100%}</style></head><body><div class="wrap">
+</head><body><div class="wrap"><div class="topbar"><button class="ghost theme-toggle" id="themeToggle" type="button" aria-pressed="false">Dark theme</button></div>
 <header class="hero">
 <div class="hero-copy"><span class="badge">100% free · No sign-up · India</span>
 <p class="eyebrow">Long-weekend planner</p>
@@ -35,23 +35,23 @@
 
 <section class="card step"><h2><span class="step-num">1</span> Your year &amp; leave</h2><div class="grid">
 <label>Year <select id="year"><option>2027</option><option>2026</option><option>2028</option></select></label>
-<label>Leave days to spend <input id="budget" type="number" min="1" max="30" value="5"></label></div>
+<label>Leave days to spend <input id="budget" type="number" min="1" max="30" value="5"></label></div><p class="sub note" id="clamp-note">Leave days are limited to 1 to 30. Numeric inputs are also capped at 1,000,000 in code, so a stray extra digit can never produce a wild plan, anything outside the range is limited to it and said here.</p><div class="grid"></div>
 <p class="sub note">Preset = fixed-date national holidays only. Festival, state and company holidays vary — add yours below so the plan is exact for you. Always confirm with your employer's holiday list.</p></section>
 
 <section class="card step"><h2><span class="step-num">2</span> Your holidays</h2><div id="holidays" class="row"></div>
-<div class="grid" style="margin-top:12px"><input id="hdate" type="date" aria-label="Holiday date"><input id="hname" placeholder="Holiday name (e.g. Diwali, company holiday)"></div>
-<div class="row" style="margin-top:10px"><button class="ghost" id="addh">+ Add holiday</button></div></section>
+<div class="grid mt12"><input id="hdate" type="date" aria-label="Holiday date"><input id="hname" placeholder="Holiday name (e.g. Diwali, company holiday)"></div>
+<div class="row mt10"><button class="ghost" id="addh">+ Add holiday</button></div></section>
 
 <section class="card step plan-card"><div class="row"><button id="plan">✨ Maximise my leave</button>
 <a class="btn" id="wa" target="_blank" rel="noopener">Share plan on WhatsApp</a>
-<button class="ghost" id="copy">Copy plan</button><button class="ghost" onclick="window.print()">🖨 Print</button></div>
-<div id="out" style="margin-top:16px"></div></section>
+<button class="ghost" id="copy">Copy plan</button><button class="ghost" id="printBtn">🖨 Print</button></div>
+<div id="out" class="mt16"></div></section>
 
 <details class="card"><summary><strong>Admin</strong> (owner only)</summary>
-<p class="sub" style="margin:8px 0">Full access, no payments. Verified server-side; password never stored in this page.</p>
+<p class="sub my8">Full access, no payments. Verified server-side; password never stored in this page.</p>
 <div class="grid"><input id="aemail" type="email" placeholder="Admin email" autocomplete="username">
 <input id="apass" type="password" placeholder="Admin password" autocomplete="current-password"></div>
-<div class="row" style="margin-top:10px"><button class="ghost" id="alogin">Admin sign in</button></div><p id="aresult"></p></details>
-<footer>Leave Maximiser · Free forever · Your holidays stay in your browser · <a href="#" onclick="alert('Privacy: no data is collected or uploaded. Holiday dates vary by state/employer — confirm before booking travel.');return false">Privacy &amp; accuracy note</a></footer>
-</div><script type="module" src="src/app.js"></script><script src="https://auth.productbyronee.me/admin-check.js" defer></script><footer class="rm-footer" style="padding:28px 16px 34px;text-align:center;font-size:.88rem;line-height:1.6;opacity:.85;border-top:1px solid rgba(127,127,127,.25);margin-top:48px">© Ronee Medhi · <a href="https://productbyronee.me/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">LinkedIn</a></footer>
+<div class="row mt10"><button class="ghost" id="alogin">Admin sign in</button></div><p id="aresult"></p></details>
+<footer>Leave Maximiser · Free forever · Your holidays stay in your browser · <a href="#" id="privacyLink">Privacy &amp; accuracy note</a></footer>
+</div><script type="module" src="src/app.js"></script><script src="https://auth.productbyronee.me/admin-check.js" defer></script><footer class="rm-footer">© Ronee Medhi · <a href="https://productbyronee.me/" target="_blank" rel="noopener noreferrer">productbyronee.me</a> · <a href="https://www.linkedin.com/in/roneemedhi/" target="_blank" rel="noopener noreferrer">LinkedIn</a></footer>
 </body></html>
